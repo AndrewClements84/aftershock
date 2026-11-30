@@ -1,0 +1,11 @@
+node_modules/
+.build/
+.sites-runtime/
+dist/
+test-results/
+playwright-report/
+.env*
+.dev.vars*
+!.env.example
+*.log
+.DS_Store

@@ -1,0 +1,27 @@
+{
+  "engineVersion": "1.0.0",
+  "runtime": "v22.20.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "cpu": "Intel(R) Core(TM) i7-14700HX",
+  "samples": 200,
+  "warmupRuns": 20,
+  "config": {
+    "version": 1,
+    "name": "The payment domino",
+    "seed": 42,
+    "traffic": 500,
+    "fault": "latency",
+    "target": "payments",
+    "faultStart": 12,
+    "faultDuration": 20,
+    "retries": 3,
+    "circuitBreaker": false,
+    "retryBudget": false,
+    "extraCapacity": false
+  },
+  "p50Milliseconds": 1.179,
+  "p95Milliseconds": 1.869,
+  "responseBytes": 341612,
+  "scope": "Local in-process engine only; excludes HTTP, serialization time, cold starts and browser rendering. Not a production latency claim."
+}
