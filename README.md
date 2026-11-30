@@ -80,6 +80,12 @@ npx wrangler deploy
 
 Choose your own Worker name before deployment. `.openai/hosting.json` is an empty portable manifest; if you deploy with Sites, register your own project before publishing. Public hosting should apply edge rate limiting and an appropriate cost limit; the API bounds each request but does not implement a distributed quota.
 
+## Contributing
+
+Changes to `main` go through a pull request with passing, up-to-date `verify` checks and resolved conversations. History stays linear through squash merges; force pushes and branch deletion are blocked, including for administrators. This personal repository does not require another person's approval to merge.
+
+Dependabot groups Vite, its React plugin, and esbuild because their peer dependencies must remain compatible. Node type definitions stay on the Node 22 major used by development and CI.
+
 ## Scope and honest limits
 
 This is a fixed-topology, aggregate flow model, not a production chaos agent. It models finite retry cohorts, bounded queues, weighted dependencies, and a simplified breaker state machine. Latency and availability are estimates, not observed SLAs. It omits real sockets, correlated failures, cancellation propagation, individual request deadlines, and production scheduling. [The model specification](docs/model.md) explains the equations and their implications.

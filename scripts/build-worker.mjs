@@ -37,7 +37,7 @@ await build({
     ssr: 'src/server/worker.ts',
     minify: true,
     target: 'es2022',
-    rollupOptions: { output: { entryFileNames: 'index.js', inlineDynamicImports: true } },
+    rolldownOptions: { output: { entryFileNames: 'index.js' } },
   },
 });
 await mkdir('dist/.openai', { recursive: true });
