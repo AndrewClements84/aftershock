@@ -4,6 +4,16 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      build-tooling:
+        patterns:
+          - vite
+          - '@vitejs/plugin-react'
+          - esbuild
+    ignore:
+      - dependency-name: '@types/node'
+        update-types:
+          - version-update:semver-major
   - package-ecosystem: github-actions
     directory: /
     schedule:
